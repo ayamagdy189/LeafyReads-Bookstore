@@ -1,0 +1,189 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "name": "Administrator"
+    },
+    {
+      "id": 2,
+      "username": "customer",
+      "password": "customer123",
+      "role": "customer",
+      "name": "Customer User"
+    }
+  ],
+  "authors": [
+    {
+      "id": 1,
+      "name": "Brandon Sanderson",
+      "bio": "Brandon Sanderson is an American fantasy and science fiction writer. He is best known for the Cosmere universe, in which most of his fantasy novels are set. In addition to creating his own fantasy worlds, he is also known for finishing Robert Jordan's epic fantasy series The Wheel of Time.",
+      "avatarUrl": "https://picsum.photos/80?1",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Agatha Christie",
+      "bio": "Agatha Christie was an English writer known for her 66 detective novels and 14 short story collections, particularly those revolving around fictional detectives Hercule Poirot and Miss Marple. She also wrote the world's longest-running play, The Mousetrap.",
+      "avatarUrl": "https://picsum.photos/80?2",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Andy Weir",
+      "bio": "Andy Weir is an American novelist and software engineer. His debut novel, The Martian, was originally self-published on his blog, then later re-released after Crown Publishing Group purchased the exclusive publishing rights.",
+      "avatarUrl": "https://picsum.photos/80?3",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "J.K. Rowling",
+      "bio": "J.K. Rowling is a British author, best known for writing the Harry Potter fantasy series. The books have won multiple awards, and sold more than 500 million copies, becoming the best-selling book series in history.",
+      "avatarUrl": "https://picsum.photos/80?4",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "name": "sppsldpl'dl'",
+      "bio": "d'[l\nd';",
+      "avatarUrl": "https://www.google.com/",
+      "id": 5
+    },
+    {
+      "name": "d'l'd;",
+      "bio": "d'l;'ldkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "avatarUrl": "https://www.google.com/",
+      "id": 6
+    }
+  ],
+  "books": [
+    {
+      "id": 2,
+      "title": "The Murder of Roger Ackroyd",
+      "authorId": 2,
+      "year": 1926,
+      "tags": [
+        "mystery",
+        "detective",
+        "crime"
+      ],
+      "coverUrl": "https://picsum.photos/120?11",
+      "description": "Hercule Poirot comes out of retirement in one of Agatha Christie's ten favorite novels, which was also the source of one of her most successful plays, Alibi. The peaceful English village of King's Abbot is stunned. First, the attractive widows Ferrars dies from an overdose of veronal. Not twenty-four hours later, Roger Ackroyd—the man she had planned to marry—is murdered at his home.",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Project Hail Mary",
+      "authorId": 3,
+      "year": 2021,
+      "tags": [
+        "sci-fi",
+        "space",
+        "science"
+      ],
+      "coverUrl": "https://picsum.photos/120?12",
+      "description": "Ryland Grace is the sole survivor on a desperate, last-chance mission—and if he fails, humanity and the earth itself will perish. Except that right now, he doesn't know that. He can't even remember his own name, let alone the nature of his assignment or how to complete it. All he knows is that he's been asleep for a very, very long time. And he's just been awakened to find himself millions of miles from home, with nothing but two corpses for company.",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "The Martian",
+      "authorId": 3,
+      "year": 2011,
+      "tags": [
+        "sci-fi",
+        "space",
+        "survival"
+      ],
+      "coverUrl": "https://picsum.photos/120?13",
+      "description": "Six days ago, astronaut Mark Watney became one of the first people to walk on Mars. Now, he's sure he'll be the first person to die there. After a dust storm nearly kills him and forces his crew to evacuate while thinking him dead, Mark finds himself stranded and completely alone with no way to even signal Earth that he's alive—and even if he could get word out, his supplies would be gone long before a rescue could arrive.",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "authorId": 4,
+      "year": 1997,
+      "tags": [
+        "fantasy",
+        "magic",
+        "young-adult"
+      ],
+      "coverUrl": "https://picsum.photos/120?14",
+      "description": "Harry Potter has never played a sport while flying on a broomstick. He's never worn a Cloak of Invisibility, befriended a giant, or helped hatch a dragon. All Harry knows is a miserable life with the Dursleys, his horrible aunt and uncle, and their abominable son, Dudley. Harry's room is a tiny closet at the foot of the stairs, and he hasn't had a birthday party in eleven years.",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "The Way of Kings",
+      "authorId": 1,
+      "year": 2010,
+      "tags": [
+        "fantasy",
+        "epic",
+        "magic"
+      ],
+      "coverUrl": "https://picsum.photos/120?15",
+      "description": "Roshar is a world of stone and storms. Uncanny tempests of incredible power sweep across the rocky terrain so frequently that they have shaped ecology and civilization alike. Animals hide in shells, trees pull in branches, and grass retracts into the soilless ground. Cities are built only where the topography offers shelter.",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Murder on the Orient Express",
+      "authorId": 2,
+      "year": 1934,
+      "tags": [
+        "mystery",
+        "detective",
+        "crime"
+      ],
+      "coverUrl": "https://picsum.photos/120?16",
+      "description": "Just after midnight, a snowdrift stops the Orient Express in its tracks. The luxurious train is surprisingly full for the time of the year, but by the morning it is one passenger fewer. An American tycoon lies dead in his compartment, stabbed a dozen times, his door locked from the inside.",
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2025-01-01T10:00:00Z"
+    },
+    {
+      "title": "ooo",
+      "authorId": 4,
+      "year": 2025,
+      "description": "dddlf;okfpeofp;lef'",
+      "coverUrl": "https://www.google.com/",
+      "tags": [
+        "fantasy"
+      ],
+      "id": 8
+    },
+    {
+      "title": "لبسلعتنيا",
+      "authorId": 4,
+      "year": 2025,
+      "description": "ميطمطحممبننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننننن",
+      "coverUrl": "https://www.google.com/",
+      "tags": [
+        "Science Fiction"
+      ],
+      "id": 9
+    },
+    {
+      "title": "تامنكمنكم",
+      "authorId": 4,
+      "year": 2025,
+      "description": "تتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتتت",
+      "coverUrl": "",
+      "tags": [
+        "Science Fiction"
+      ],
+      "id": 10
+    }
+  ]
+}
